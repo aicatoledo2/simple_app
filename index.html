@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Simple Booking</title>
+</head>
+<body>
+  <div id="siteBanner" class="banner" role="region" aria-label="Site announcement">
+    <div class="container banner-inner">
+      <span class="banner-text">Holiday hours: we're closed Dec 25 — use code <strong>HOLIDAY10</strong> for 10% off.</span>
+      <button id="bannerClose" class="banner-close" aria-label="Dismiss announcement">×</button>
+    </div>
+  </div>
+  <header class="header">
+    <div class="container">
+      <h1>Simple Booking</h1>
+      <p>Quickly reserve a table or appointment.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="booking">
+      <h2>Make a Booking</h2>
+      <form id="bookingForm">
+        <label>Name
+          <input type="text" id="name" required placeholder="Full name">
+        </label>
+
+        <label>Email
+          <input type="email" id="email" required placeholder="you@example.com">
+        </label>
+
+        <label>Phone
+          <input type="tel" id="phone" placeholder="Optional">
+        </label>
+
+        <div class="row">
+          <label>Date
+            <input type="date" id="date" required>
+          </label>
+
+          <label>Time
+            <input type="time" id="time" required>
+          </label>
+
+          <label>Party Size
+            <select id="size">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6+</option>
+            </select>
+          </label>
+        </div>
+
+        <label>Notes
+          <textarea id="notes" rows="3" placeholder="Any special requests"></textarea>
+        </label>
+
+        <button type="submit" class="btn">Book Now</button>
+      </form>
+
+      <div id="message" aria-live="polite" class="message"></div>
+    </section>
+
+    <aside class="bookings-list">
+      <h2>Your Bookings</h2>
+      <ul id="bookings"></ul>
+    </aside>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

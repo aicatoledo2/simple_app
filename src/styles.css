@@ -1,0 +1,34 @@
+/* Simple styling for the booking site (moved to src/) */
+:root{--accent:#2b7a78;--muted:#6b7280;--bg:#f7f7f8}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;line-height:1.4;margin:0;background:var(--bg);color:#111}
+.container{max-width:960px;margin:0 auto;padding:20px}
+.header{background:#fff;border-bottom:1px solid #e6e6e6}
+.header .container{padding:24px}
+.header h1{margin:0;font-size:1.6rem}
+.header p{margin:6px 0 0;color:var(--muted)}
+main{display:flex;gap:24px;padding:20px 0}
+.booking{flex:2;background:#fff;padding:18px;border-radius:8px;box-shadow:0 1px 4px rgba(16,24,40,0.03)}
+.bookings-list{flex:1;background:#fff;padding:18px;border-radius:8px;min-width:220px}
+form label{display:block;margin-bottom:12px;font-size:0.95rem}
+input[type="text"],input[type="email"],input[type="tel"],input[type="date"],input[type="time"],select,textarea{width:100%;padding:10px;border:1px solid #d1d5db;border-radius:6px;margin-top:6px}
+.row{display:flex;gap:12px}
+.row label{flex:1}
+.btn{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:8px;font-weight:600;cursor:pointer}
+.message{margin-top:12px;min-height:24px}
+.message.success{color:green}
+.message.error{color:#c53030}
+#bookings{list-style:none;padding:0;margin:0}
+#bookings li{padding:10px;border-bottom:1px solid #f1f1f1}
+#bookings li .note{font-size:0.9rem;color:var(--muted);margin-top:6px}
+#bookings li button{margin-top:8px;background:transparent;border:1px solid #e5e7eb;padding:6px;border-radius:6px;cursor:pointer}
+@media (max-width:840px){main{flex-direction:column} .row{flex-direction:column}}
+
+/* Announcement banner */
+.banner{background:#fffbeb;color:#92400e;border-bottom:1px solid #fcd34d}
+.banner .banner-inner{display:flex;align-items:center;justify-content:space-between;padding:10px 20px}
+.banner-text{font-weight:600}
+.banner-close{background:transparent;border:none;font-size:20px;line-height:1;cursor:pointer;color:inherit;padding:6px 8px;border-radius:6px}
+.banner-close:focus{outline:2px solid rgba(39,83,98,0.15)}
+@media (max-width:640px){.banner .banner-inner{flex-direction:column;gap:8px;text-align:center}}
